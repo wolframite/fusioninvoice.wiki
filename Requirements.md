@@ -1,5 +1,3 @@
-# Requirements
-
 FusionInvoice is web-based software, so to install and use it, you must have a server environment of some sort. Please review the minimum requirements below to determine whether or not you will be able to install and use the software. If you have any questions about the requirements, please open an issue with a question tag.
 
 * A web server of some sort - Apache, nginx, etc.
