@@ -30,8 +30,25 @@ Typically you should only have to configure the host, database, username and pas
 ```
 
 ### Step 5: License key configuration
+
+**This step won't be necessary any more after the check is removed**
+
 Open config/app.php from the unzipped installer package and replace the ReplaceThisWithYourOwnLicenseKey value with your license key listed in your FusionInvoice.com account panel and save the modified file. Be sure there are no leading or trailing spaces.
 
 ```
 'key' => 'ReplaceThisWithYourOwnLicenseKey',
 ```
+
+### Step 6: Upload the files to your server
+Upload the unzipped files from your computer to a new, empty folder on your server. It is recommended that you use a standard FTP program such as [FileZilla](https://filezilla-project.org/download.php?type=client) to upload the files to your server. This initial upload may take a few minutes to complete.
+
+### Step 7: Set folder permissions
+Apply recursive write permissions to the following folders (including all the folders and files contained within):
+
+* storage
+* bootstrap/cache
+
+The exact steps to set the appropriate permissions will depend on your web host and server configuration. FusionInvoice cannot advise on the exact steps or permissions to apply to make these folders writable. If you have questions about this step, please contact your web host or system administrator.
+Step 8: Complete the install
+
+To finalize the installation, visit http://YourFusionInvoiceURL/setup in your web browser. If http://YourFusionInvoiceURL/setup produces an error, try using http://YourFusionInvoiceURL/index.php/setup instead. This last step of the installation process will create the required database tables and prompt you for information to create your user account. Once you have completed this last step, you will be able to log in to your FusionInvoice system.
